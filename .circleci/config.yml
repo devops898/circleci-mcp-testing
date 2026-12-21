@@ -1,0 +1,10 @@
+version: 2.1
+jobs:
+  hello:
+    docker:
+      - image: cimg/base:stable
+    steps:
+      - run: echo hi
+workflows:
+  main:
+    jobs: [hello]
